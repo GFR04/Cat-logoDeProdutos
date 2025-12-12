@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Nome": "Tênis Nike Revolution",
+    "Preco": 199.90,
+    "ImagemUrl": "https://picsum.photos/400?random=1"
+  },
+  {
+    "Id": 2,
+    "Nome": "Blusa Feminina Tricot",
+    "Preco": 139.90,
+    "ImagemUrl": "https://picsum.photos/400?random=2"
+  },
+  {
+    "Id": 3,
+    "Nome": "Camisa Polo Masculina",
+    "Preco": 129.90,
+    "ImagemUrl": "https://picsum.photos/400?random=3"
+  }
+]

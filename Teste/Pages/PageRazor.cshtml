@@ -1,0 +1,23 @@
+﻿@page
+@model Teste.Pages.PageRazorModel
+@{
+    <h1>Meus Produtos</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Produto</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Produtos)
+            {
+                <tr>
+                    <td>@item.Nome</td>
+                    <td>@item.Preco.ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

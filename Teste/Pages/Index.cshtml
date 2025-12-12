@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+<div class="catalog-container">
+    @foreach (var produto in Model.Produtos)
+    {
+        <div class="catalog-card">
+            <img src="@produto.ImagemUrl" alt="@produto.Nome" class="catalog-img" />
+
+            <h2 class="catalog-title">@produto.Nome</h2>
+            <p class="catalog-price">@produto.Preco.ToString("C")</p>
+
+            <a class="catalog-btn"
+               target="_blank"
+               href="https://wa.me/5534984010680?text=Olá!%20Tenho%20interesse%20no%20produto%20 @produto.Nome">
+                Entrar em contato
+            </a>
+        </div>
+    }
+</div>

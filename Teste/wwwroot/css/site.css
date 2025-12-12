@@ -1,0 +1,63 @@
+/* --- GRID DO CATÁLOGO --- */
+.catalog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+/* --- CARD DO PRODUTO --- */
+.catalog-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    text-align: center;
+    padding-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .catalog-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+    }
+
+/* --- IMAGEM --- */
+.catalog-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+/* --- TÍTULO --- */
+.catalog-title {
+    font-size: 1.2rem;
+    margin: 15px 10px 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* --- PREÇO --- */
+.catalog-price {
+    color: #27ae60;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* --- BOTÃO WHATSAPP --- */
+.catalog-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #25d366;
+    color: white !important;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+    .catalog-btn:hover {
+        background: #1ebe5b;
+    }
