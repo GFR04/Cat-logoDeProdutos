@@ -1,12 +1,87 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|d:\\onedrive - grupo bit\\dados\\\u00E1rea de trabalho\\teste\\teste\\teste\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|solutionrelative:teste\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|d:\\onedrive - grupo bit\\dados\\\u00E1rea de trabalho\\teste\\teste\\teste\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|solutionrelative:teste\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|d:\\onedrive - grupo bit\\dados\\\u00E1rea de trabalho\\teste\\teste\\teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|solutionrelative:teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|d:\\onedrive - grupo bit\\dados\\\u00E1rea de trabalho\\teste\\teste\\teste\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{46F94121-9146-7738-04AB-CF6591008EFB}|Teste\\Teste.csproj|solutionrelative:teste\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Teste\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Teste\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwBUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T16:26:32.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "Teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "Teste\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAMoBAAAAAAAAAAAowNQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T16:15:42.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Teste\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Teste\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T16:13:58.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Teste\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\OneDrive - GRUPO BIT\\DADOS\\\u00C1rea de Trabalho\\Teste\\Teste\\Teste\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Teste\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T16:07:38.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

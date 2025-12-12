@@ -47,7 +47,6 @@ D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net1
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\7sqw0c0mat-{0}-j5mq2jizvt-j5mq2jizvt.gz
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\3rqt7ri5up-{0}-06098lyss8-06098lyss8.gz
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\t0o0df3v6o-{0}-nvvlpmu67g-nvvlpmu67g.gz
-D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\5o6cez4r97-{0}-s35ty4nyc5-s35ty4nyc5.gz
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\6znu16dgvw-{0}-pj5nd1wqec-pj5nd1wqec.gz
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\07rtbhss82-{0}-46ein0sx1k-46ein0sx1k.gz
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\my4zj0iqic-{0}-v0zj4ognzu-v0zj4ognzu.gz
@@ -97,3 +96,5 @@ D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net1
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\ref\Teste.dll
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\bin\Debug\net10.0\dados.json
 D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\xubkhdj4o1-{0}-o7t8yvvmbe-o7t8yvvmbe.gz
+D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\Teste.sourcelink.json
+D:\OneDrive - GRUPO BIT\DADOS\Área de Trabalho\Teste\Teste\Teste\obj\Debug\net10.0\compressed\5o6cez4r97-{0}-frsnjrpi57-frsnjrpi57.gz
